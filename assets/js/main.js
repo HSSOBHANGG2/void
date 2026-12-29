@@ -1,6 +1,6 @@
 // ───── تنظیمات (این بخش را ویرایش کنید) ─────
 // گزینه الف: آدرس فرم Formspree (مثلاً https://formspree.io/f/xxxxxxxx) — پیام‌ها به ایمیل شما می‌رسد.
-const FORM_ENDPOINT = '';
+const FORM_ENDPOINT = 'https://formspree.io/f/xwlbyjoa';
 // گزینه ب: اگر آدرس بالا خالی باشد، تلگرام با پیام آماده باز می‌شود. آیدی بدون @
 const TELEGRAM_ID = 'YOUR_ID';
 // ─────────────────────────────────────────────
