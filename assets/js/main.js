@@ -63,7 +63,18 @@ const TELEGRAM_ID = 'YOUR_ID';
     } catch { say('ارسال نشد؛ دوباره تلاش کنید.', false); }
     btn.disabled = false;
   }));
-  
-  ...
+   
+  document.body.removeAttribute('data-bs-spy');
+  const links = [...document.querySelectorAll('#mainNav .nav-link')];
+  const targets = links.map(a => document.querySelector(a.getAttribute('href')));
+  const setActive = () => {
+    let cur = 0;
+    targets.forEach((t, i) => { if (t && t.getBoundingClientRect().top <= 140) cur = i; });
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = links.length - 1;
+    links.forEach((a, i) => a.classList.toggle('active', i === cur));
+  };
+  addEventListener('scroll', setActive, { passive: true });
+  addEventListener('resize', setActive);
   setActive();
+
 })();
