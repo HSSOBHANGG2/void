@@ -63,4 +63,7 @@ const TELEGRAM_ID = 'YOUR_ID';
     } catch { say('ارسال نشد؛ دوباره تلاش کنید.', false); }
     btn.disabled = false;
   }));
+  
+  ...
+  setActive();
 })();
